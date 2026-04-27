@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-ReadBackwards-1.06.tar.gz",
+      "gost12": "84b8798f01219a5dc8ca4eac43024221cdbfca0d03202bd7950b566181c68ddf",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-ReadBackwards-1.06.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-ReadBackwards-1.06.tar.gz",
+      "sha256": "32b2a0549389aaf88875ef03d7ebbfff2d5979eca85b7c812f6b4bb10d102f62",
+      "size": 9739,
+      "token": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-ReadBackwards-1.06.tar.gz",
+      "wanted": "File-ReadBackwards-1.06.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-ReadBackwards",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.06-1",
+    "name": "perl-File-ReadBackwards",
+    "release": "1",
+    "version": "1.06"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-ReadBackwards.spec",
+    "gost12": "2d6c7e56d2e6b162f90cbf0e67bb9f85ae1096e7d2d37b23fb4b6c4242980c2f",
+    "preprocessed_sha256": "382efaf03fcdee391548535838191971bdd8f55e259359d6e1f2bd368514d1f3",
+    "sha256": "98bfac6a1ed4adfc974b200ffeae7ada09b9821b9b8cf3650ad63dd8828609e8"
+  }
+}

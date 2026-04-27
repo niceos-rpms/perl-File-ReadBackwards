@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-ReadBackwards"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-ReadBackwards",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-ReadBackwards"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.06-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "98bfac6a1ed4adfc974b200ffeae7ada09b9821b9b8cf3650ad63dd8828609e8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0e8c3f102b62d87dba50e2508d6ecf29e176b44863cdff41d77b75675d6b17d0"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-ReadBackwards@1.06-1",
+      "type": "library",
+      "version": "1.06-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32b2a0549389aaf88875ef03d7ebbfff2d5979eca85b7c812f6b4bb10d102f62"
+        }
+      ],
+      "name": "File-ReadBackwards-1.06.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-ReadBackwards-1.06.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "File-ReadBackwards-1.06.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-ReadBackwards"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-ReadBackwards",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-ReadBackwards"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.06-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "98bfac6a1ed4adfc974b200ffeae7ada09b9821b9b8cf3650ad63dd8828609e8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0e8c3f102b62d87dba50e2508d6ecf29e176b44863cdff41d77b75675d6b17d0"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-ReadBackwards@1.06-1",
+      "type": "library",
+      "version": "1.06-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

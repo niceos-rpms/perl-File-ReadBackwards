@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-readbackwards:perl-file-readbackwards:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Config)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::More)"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl-File-ReadBackwards = 1.06-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-ReadBackwards@1.06-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0e8c3f102b62d87dba50e2508d6ecf29e176b44863cdff41d77b75675d6b17d0",
+  "metadata_format": 2,
+  "package_dir": "perl-File-ReadBackwards",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-ReadBackwards.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-ReadBackwards-1.06.tar.gz",
+        "gost12": "84b8798f01219a5dc8ca4eac43024221cdbfca0d03202bd7950b566181c68ddf",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-ReadBackwards-1.06.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-ReadBackwards-1.06.tar.gz",
+        "sha256": "32b2a0549389aaf88875ef03d7ebbfff2d5979eca85b7c812f6b4bb10d102f62",
+        "size": 9739,
+        "token": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-ReadBackwards-1.06.tar.gz",
+        "wanted": "File-ReadBackwards-1.06.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.06-1",
+    "gost12": "2d6c7e56d2e6b162f90cbf0e67bb9f85ae1096e7d2d37b23fb4b6c4242980c2f",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-File-ReadBackwards",
+    "preprocessed_sha256": "382efaf03fcdee391548535838191971bdd8f55e259359d6e1f2bd368514d1f3",
+    "release": "1",
+    "sha256": "98bfac6a1ed4adfc974b200ffeae7ada09b9821b9b8cf3650ad63dd8828609e8",
+    "summary": "Read a file backwards by lines",
+    "url": "https://metacpan.org/release/File-ReadBackwards",
+    "version": "1.06"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
